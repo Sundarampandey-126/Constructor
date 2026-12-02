@@ -1,0 +1,72 @@
+1.
+
+class Student {
+    String name;
+    int rollNo;
+
+    Student(String n, int r) {
+        name = n;
+        rollNo = r;
+    }
+
+    void display() {
+        System.out.println(name);
+        System.out.println(rollNo);
+    }
+
+    public static void main(String[] args) {
+        Student s = new Student("Sundaram", 705);
+        s.display();
+    }
+}
+
+
+
+2.
+
+class Employee {
+    String name;
+    int id;
+    int salary;
+
+    Employee(String n, int i, int s) {
+        name = n;
+        id = i;
+        salary = s;
+    }
+
+    void display() {
+        System.out.println(name);
+        System.out.println(id);
+        System.out.println(salary);
+    }
+
+    public static void main(String[] args) {
+        Employee e = new Employee("Rahul", 101, 25000);
+        e.display();
+    }
+}
+
+
+
+3.
+
+class Product {
+    String name;
+    int price;
+
+    Product(String n, int p) {
+        name = n;
+        price = p;
+    }
+
+    void display() {
+        System.out.println("Product: " + name);
+        System.out.println("Price: " + price);
+    }
+
+    public static void main(String[] args) {
+        Product p = new Product("Laptop", 45000);
+        p.display();
+    }
+}
