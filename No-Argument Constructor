@@ -1,0 +1,68 @@
+1.
+
+class Car {
+    String brand;
+    String color;
+
+    Car() {
+        brand = "Tata";
+        color = "Black";
+    }
+
+    void display() {
+        System.out.println(brand);
+        System.out.println(color);
+    }
+
+    public static void main(String[] args) {
+        Car c = new Car();
+        c.display();
+    }
+}
+
+
+2.
+
+class Student {
+    String name;
+    int rollNo;
+
+    Student() {
+        name = "Sundaram";
+        rollNo = 705;
+    }
+
+    void display() {
+        System.out.println(name);
+        System.out.println(rollNo);
+    }
+
+    public static void main(String[] args) {
+        Student s = new Student();
+        s.display();
+    }
+}
+
+
+
+3.
+
+class Laptop {
+    String brand;
+    int ram;
+
+    Laptop() {
+        brand = "HP";
+        ram = 8;
+    }
+
+    void display() {
+        System.out.println(brand);
+        System.out.println(ram + " GB");
+    }
+
+    public static void main(String[] args) {
+        Laptop l = new Laptop();
+        l.display();
+    }
+}
